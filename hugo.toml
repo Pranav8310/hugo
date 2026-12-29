@@ -1,7 +1,7 @@
 baseURL = 'https://pranav8310.github.io/hugo/'
 title = "Pranav's Blog"
 author = 'Pranav'
-languageCode = 'en-us'
+locale = 'en-us'
 DefaultContentLanguage = 'en'
 theme = 'paper'
 enableInlineShortcodes = true
