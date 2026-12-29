@@ -18,8 +18,9 @@ enableInlineShortcodes = true
 
   # Avatar (you can use email for Gravatar or a path to image)
   # avatar = 'your-email@gmail.com'
-  name = 'Hello World'
-  bio = 'Welcome to my blog'
+  name = 'Pranav | Data Engineering Notes'
+  bio = 'Hands-on guides on Spark, Databricks, cloud data platforms and the lakehouse. Written from real projects, one pipeline at a time.'
+  description = 'Practical data engineering blog by Pranav: Apache Spark, Azure Databricks, GCP BigQuery, Iceberg, DuckDB and lakehouse architecture, explained through real, end-to-end projects.'
 
 # Enable raw HTML rendering
 [markup]
